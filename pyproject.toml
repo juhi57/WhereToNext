@@ -42,8 +42,8 @@ dev = [
 wheretonext = "app.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/yourname/WhereToNext"
-Issues = "https://github.com/yourname/WhereToNext/issues"
+Homepage = "https://github.com/juhi57/WhereToNext"
+Issues = "https://github.com/juhi57/WhereToNext/issues"
 
 [tool.setuptools.packages.find]
 include = ["app*"]

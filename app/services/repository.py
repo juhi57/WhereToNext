@@ -13,7 +13,7 @@ purely to make the listing query cheap.
 
 from __future__ import annotations
 
-from datetime import UTC, date, datetime
+from datetime import date, datetime
 from typing import Any
 
 from sqlalchemy import JSON, Date, DateTime, Float, String, select
@@ -189,7 +189,3 @@ class ItineraryRepository:
         async with self._db.session() as session:
             rows = (await session.execute(select(ItineraryRecord.id))).scalars().all()
             return len(rows)
-
-
-def utcnow() -> datetime:
-    return datetime.now(UTC)

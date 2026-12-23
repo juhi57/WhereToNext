@@ -56,10 +56,3 @@ class RateLimitedError(WhereToNextError):
     def __init__(self, message: str, *, retry_after: int = 60) -> None:
         super().__init__(message)
         self.retry_after = retry_after
-
-
-class InfeasibleTripError(WhereToNextError):
-    """The budget cannot cover even the unavoidable costs of the trip."""
-
-    status_code = 422
-    code = "trip_infeasible"
